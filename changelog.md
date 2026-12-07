@@ -7,6 +7,7 @@
 
 #### v11.06
 
+- Added kintoun christmas mod on desktop
 - Renamed the kamehouse-vlcrc module to kamehouse-ztvrc
 - Renamed VLC player shell scripts and functions to ZTV
 - Renamed vlc-rc API paths to ztv-rc and the vlcPlayer cache token to ztvPlayer

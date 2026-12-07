@@ -353,7 +353,7 @@ random_src = [
 [ztv_player_off_kintoun_widget]
 use_christmas = true
 img_src = "lib/ui/img/dbz/kintoun.png"
-img_src_christmas = "lib/ico/kintoun-christmas.png"
+img_src_christmas = "lib/ui/img/dbz/kintoun-christmas.png"
 pos_x = 285
 pos_y = 60
 width = 220
